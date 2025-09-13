@@ -1,0 +1,7 @@
+<h1>The Message is:</h1>
+
+<ul *ngIf="msgService.Messages">
+  <li *ngFor="let m of msgService.Messages">{{ m }}</li>
+</ul>
+
+<button (click)="clear()">Clear</button>

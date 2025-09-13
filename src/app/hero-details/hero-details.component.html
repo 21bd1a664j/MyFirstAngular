@@ -1,0 +1,20 @@
+<!-- <div *ngIf="myHero">
+    <h2>Hero Details</h2>
+    <input type="text" [(ngModel)]="myHero.name"/>
+    <div>id: {{myHero.id}}</div>
+    <button (click)="updateHero()">Update Hero</button> 
+</div> -->
+<h2>Hero Details</h2>
+<a *ngIf="myHero" routerLink="/detail/{{myHero.id}}" (click)="getMessage()">
+    {{myHero.id}}-{{myHero.name}}
+</a>
+
+<div *ngIf="myHero">
+    <h2>Hero Details</h2>
+    <input type="text" [(ngModel)]="myHero.name"/>
+    <div>id: {{myHero.id}}</div>
+    <button (click)="UpdateHero()">Update Hero</button> 
+</div>
+
+<button type="button" (click)="goBack()">Go Back</button>
+

@@ -1,0 +1,35 @@
+<!-- <ul class="heros">
+    <li *ngFor="let i of heroArray">
+        <button type="button" (click)="onSelect(i)">
+            <span class="badge">{{i.id}}</span>
+            <span class="name">{{i.name}}</span>
+        </button>
+    </li>
+    <div *ngIf="selectedHero">
+        <h2>{{selectedHero.name | uppercase}} Details</h2>
+        <div>
+            id:{{selectedHero.id}}
+        </div>
+    </div>
+</ul> -->
+
+<h2>My Heros</h2>
+<!-- <ul class="heros">
+    <li *ngFor="let h of heroArray;let i=index">
+        <button [class.selected]="h===selectedHero" type="button" (click)="onSelect(h,i)">
+            <span class="badge">{{h.id}}</span>
+            <span class="name">{{h.name | uppercase}}</span>
+        </button>
+    </li>
+</ul> -->
+
+<!-- <app-hero-details [myHero]="selectedHero" (valueChange)="updateHero($event)"></app-hero-details> -->
+
+<ul class="heros">
+    <li *ngFor="let h of heroArray">
+        <a routerLink="/detail/{{h.id}}">
+            <span class="badge">{{h.id}}</span>
+            <span class="name">{{h.name | uppercase}}</span>
+        </a>
+    </li>
+</ul>

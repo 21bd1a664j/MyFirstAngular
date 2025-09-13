@@ -1,0 +1,7 @@
+<!-- <div>on-click="OnDivClick()"> -->
+<div >
+    Enter You Name: <input type="text" [(ngModel)]="userName" /><br />
+    <button (click)="greet()">Greet Me!</button><br />
+    <button (click)="onShow($event)">Show Me!</button><br />
+    Original Name: <p>{{userName}}</p>
+</div>
